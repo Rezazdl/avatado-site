@@ -1,0 +1,441 @@
+{
+  "seo": {
+    "title": "Avatado — Your webcam. Your character.",
+    "description": "Avatado moves a 3D character with your face, head, hands and every finger from an ordinary webcam, in real time. Stream, record reactions and make videos on Windows 10 and 11.",
+    "ogTitle": "Avatado — Your webcam. Your character.",
+    "ogDescription": "A real-time avatar app for Windows. Face, head, hands and fingers from an ordinary webcam.",
+    "ogImage": "assets/brand/og-image.png"
+  },
+  "nav": {
+    "items": [
+      {
+        "href": "#cast",
+        "label": "Characters",
+        "mobileLabel": "Characters"
+      },
+      {
+        "href": "#videos",
+        "label": "Videos",
+        "mobileLabel": "Videos"
+      },
+      {
+        "href": "#custom",
+        "label": "Custom",
+        "mobileLabel": "Custom characters"
+      },
+      {
+        "href": "#help",
+        "label": "Help",
+        "mobileLabel": "Help"
+      }
+    ],
+    "downloadLabel": "Download",
+    "mobileDownloadLabel": "Download for Windows"
+  },
+  "banner": {
+    "video": "",
+    "videoMobile": "",
+    "poster": "",
+    "emptyLabel": "Demo reel · coming soon",
+    "soundLabel": "Watch with sound"
+  },
+  "hero": {
+    "eyebrow": "Early access · Windows 10 & 11",
+    "line1": "Your webcam.",
+    "line2": "Your",
+    "words": [
+      "character.",
+      "alter ego.",
+      "co-host.",
+      "stage name.",
+      "avocado."
+    ],
+    "lede": "Live 3D characters for streams and videos. Just a webcam.",
+    "downloadLabel": "Download for Windows",
+    "demoLabel": "Watch the demo"
+  },
+  "mascot": {
+    "poster": "",
+    "model": "",
+    "morphMap": {},
+    "landmarks": [],
+    "camera": {
+      "fov": 28,
+      "position": [
+        0,
+        0.15,
+        3.2
+      ],
+      "target": [
+        0,
+        0.05,
+        0
+      ]
+    }
+  },
+  "cast": {
+    "show": true,
+    "label": "The cast",
+    "title": "Studio-made. Camera-ready.",
+    "tags": "Face, hands & fingers rigged · Fur and hair that bounce · Made by the Avatado studio",
+    "image": "",
+    "video": "",
+    "alt": "The Avatado characters together",
+    "characters": []
+  },
+  "platforms": {
+    "show": true,
+    "label": "Shows up as a webcam in",
+    "items": [
+      "OBS Studio",
+      "Streamlabs",
+      "Twitch",
+      "YouTube",
+      "TikTok LIVE"
+    ],
+    "fine": "Product names belong to their owners; Avatado isn't affiliated with them."
+  },
+  "make": {
+    "show": true,
+    "label": "Ideas",
+    "title": "What will you make?",
+    "cards": [
+      {
+        "color": "forest",
+        "art": "youtube",
+        "artText": "",
+        "soon": false,
+        "tag": "Long videos · Shorts",
+        "title": "YouTube",
+        "text": "Your channel, your character."
+      },
+      {
+        "color": "white",
+        "art": "live",
+        "artText": "",
+        "soon": false,
+        "tag": "Twitch · YouTube · TikTok LIVE",
+        "title": "Streams",
+        "text": "Chat will have opinions."
+      },
+      {
+        "color": "lime",
+        "art": "punct",
+        "artText": "?!",
+        "soon": false,
+        "tag": "React · Record · Post",
+        "title": "Reactions & videos",
+        "text": "Your face, but louder."
+      },
+      {
+        "color": "lens",
+        "art": "abc",
+        "artText": "ABC",
+        "soon": false,
+        "tag": "Lessons · Stories",
+        "title": "Videos for kids",
+        "text": "Lessons with a face kids remember."
+      },
+      {
+        "color": "ivory",
+        "art": "keys",
+        "artText": "",
+        "soon": true,
+        "tag": "Face capture for your animation",
+        "title": "Your own animation",
+        "text": "Act it out, drive your own characters."
+      },
+      {
+        "color": "avocado",
+        "art": "tm",
+        "artText": "™",
+        "soon": false,
+        "tag": "Ads · Explainers · Mascots",
+        "title": "Brand content",
+        "text": "Give your brand a face that talks."
+      },
+      {
+        "color": "sage",
+        "art": "wave",
+        "artText": "",
+        "soon": true,
+        "tag": "Two hosts · Two characters",
+        "title": "Two-person podcast",
+        "text": "Talk it out, in character."
+      }
+    ]
+  },
+  "videos": {
+    "show": true,
+    "label": "Videos",
+    "title": "Less reading. More watching.",
+    "demoTab": "Demos",
+    "tutorialTab": "Tutorials",
+    "youtubeLabel": "Everything on YouTube",
+    "items": [
+      {
+        "kind": "demo",
+        "topic": "",
+        "title": "Avatado in 60 seconds",
+        "src": "",
+        "duration": "",
+        "poster": ""
+      },
+      {
+        "kind": "demo",
+        "topic": "",
+        "title": "Face, hands and fingers from one webcam",
+        "src": "",
+        "duration": "",
+        "poster": ""
+      },
+      {
+        "kind": "demo",
+        "topic": "",
+        "title": "Fur and hair in motion",
+        "src": "",
+        "duration": "",
+        "poster": ""
+      },
+      {
+        "kind": "demo",
+        "topic": "",
+        "title": "Live in OBS with a transparent background",
+        "src": "",
+        "duration": "",
+        "poster": ""
+      },
+      {
+        "kind": "tutorial",
+        "topic": "Getting started",
+        "title": "Install and first launch",
+        "src": "",
+        "duration": "",
+        "poster": ""
+      },
+      {
+        "kind": "tutorial",
+        "topic": "Getting started",
+        "title": "Calibrate your face",
+        "src": "",
+        "duration": "",
+        "poster": ""
+      },
+      {
+        "kind": "tutorial",
+        "topic": "Tracking",
+        "title": "Hand and finger tracking",
+        "src": "",
+        "duration": "",
+        "poster": ""
+      },
+      {
+        "kind": "tutorial",
+        "topic": "Streaming",
+        "title": "OBS with Spout2 (transparent)",
+        "src": "",
+        "duration": "",
+        "poster": ""
+      },
+      {
+        "kind": "tutorial",
+        "topic": "Recording",
+        "title": "Record a video with sound",
+        "src": "",
+        "duration": "",
+        "poster": ""
+      },
+      {
+        "kind": "tutorial",
+        "topic": "Tips",
+        "title": "Hotkeys and game mode",
+        "src": "",
+        "duration": "",
+        "poster": ""
+      }
+    ]
+  },
+  "custom": {
+    "show": true,
+    "label": "Custom characters",
+    "title": "A character that's unmistakably you.",
+    "lede": "Your mascot, your brand, your cat as a wizard. Designed and rigged by our studio.",
+    "buttonLabel": "Request a character",
+    "mailSubject": "Custom character",
+    "contactLead": "Or write to",
+    "steps": [
+      "Design",
+      "Expressions",
+      "Rigging",
+      "Materials",
+      "Yours"
+    ]
+  },
+  "privacy": {
+    "show": true,
+    "title": "Your camera stays on your computer.",
+    "items": [
+      "Processed on your PC",
+      "No camera images uploaded",
+      "No account, no sign-up",
+      "Nothing recorded unless you hit Record"
+    ]
+  },
+  "download": {
+    "label": "Download",
+    "title": "Ready to be someone else?",
+    "url": "",
+    "buttonLabel": "Download for Windows",
+    "reqLinkLabel": "System requirements",
+    "meta": [
+      "Windows 10 & 11, 64-bit",
+      "Free during early access",
+      "About 3 GB"
+    ],
+    "steps": [
+      "Install",
+      "Pick a character",
+      "Choose “Avatado Camera” in your app"
+    ],
+    "badgeRing": "FREE IN EARLY ACCESS",
+    "badgeWord": "free",
+    "smartscreen": "Windows may say “Windows protected your PC” on first run; the installer isn't code-signed yet. Click <b>More info</b>, then <b>Run anyway</b>.",
+    "reqTitle": "System requirements",
+    "reqBadge": "Checked by the installer",
+    "reqHead": [
+      "Your PC",
+      "Minimum",
+      "Recommended"
+    ],
+    "requirements": [
+      {
+        "label": "Windows",
+        "same": true,
+        "min": "Windows 10 or 11, 64-bit",
+        "rec": ""
+      },
+      {
+        "label": "Graphics",
+        "same": false,
+        "min": "GeForce GTX 1060 6 GB or Radeon RX 580, 4 GB video memory",
+        "rec": "GeForce RTX 3060, Radeon RX 6600 or Arc A750, 8 GB video memory"
+      },
+      {
+        "label": "Processor",
+        "same": false,
+        "min": "4 cores / 8 threads, like Core i7-7700 or Ryzen 5 1600",
+        "rec": "6 cores / 12 threads, like Core i5-12400 or Ryzen 5 5600"
+      },
+      {
+        "label": "Memory",
+        "same": false,
+        "min": "8 GB",
+        "rec": "16 GB"
+      },
+      {
+        "label": "Camera",
+        "same": false,
+        "min": "Any webcam",
+        "rec": "1080p webcam and a lit face"
+      },
+      {
+        "label": "Disk",
+        "same": true,
+        "min": "About 3 GB free",
+        "rec": ""
+      },
+      {
+        "label": "Internet",
+        "same": true,
+        "min": "Only to download and check for updates",
+        "rec": ""
+      }
+    ],
+    "reqNote": "The installer scores your PC out of 100 and won't install below the minimum."
+  },
+  "faq": {
+    "show": true,
+    "label": "Help",
+    "title": "Stuff people ask.",
+    "intro": "Help",
+    "items": [
+      {
+        "q": "Which apps can I use it with?",
+        "a": "OBS Studio, Streamlabs and other streaming and recording tools. Choose “Avatado Camera” as the camera, or add it in OBS through Spout2 with a transparent background."
+      },
+      {
+        "q": "Do I need an iPhone or a special camera?",
+        "a": "No. A normal webcam is enough. Avatado reads your face, body, hands and fingers from that one camera."
+      },
+      {
+        "q": "Does my video go online?",
+        "a": "No. Tracking runs on your PC, and the camera image is never uploaded. Recordings are saved only on your computer, and only when you press Record."
+      },
+      {
+        "q": "Is it free?",
+        "a": "The app is free during early access. Avatars from the shop and custom characters are paid."
+      },
+      {
+        "q": "Can I use my own 3D model?",
+        "a": "Not yet. Avatars are made by the Avatado studio so they track well from the start. If you want your own character, <a href=\"#custom\">request a custom one</a>."
+      },
+      {
+        "q": "Windows says it protected my PC. Is that normal?",
+        "a": "Yes. The installer is new and not code-signed yet, and Windows shows this for such apps. Click “More info”, then “Run anyway”. The installer only installs Avatado and the Avatado Camera."
+      }
+    ]
+  },
+  "footer": {
+    "lead": "Go make something weird.",
+    "buttonLabel": "Download for Windows",
+    "colProduct": "Product",
+    "colHelp": "Help",
+    "colLegal": "Legal",
+    "copyright": "© 2026 Avatado. All rights reserved.",
+    "tagline": "Made for people who make stuff."
+  },
+  "contact": {
+    "email": "hello@avatado.com"
+  },
+  "links": {
+    "discord": "",
+    "youtube": "",
+    "x": ""
+  },
+  "analytics": {
+    "enabled": true,
+    "websiteId": "4158cb44-0aab-4a71-b2ae-c05c0c184445",
+    "scriptUrl": "https://cloud.umami.is/script.js",
+    "domains": "avatado.com,www.avatado.com"
+  },
+  "release": {
+    "version": "1.0",
+    "url": "avatado.com/#download",
+    "notes": "",
+    "about": "Avatado brings your 3D avatar to life from a normal webcam - face, hands and body - for live streams, video calls and videos."
+  },
+  "pages": {
+    "guide": {
+      "docTitle": "Quick Start · Avatado",
+      "description": "Avatado quick start.",
+      "heading": "Quick Start",
+      "updated": "",
+      "body": "<p class=\"short\">Avatado turns your face into your avatar for streams and videos. You need Windows 10 or 11, a webcam and a graphics card from the <a href=\"./#requirements\">system requirements</a>.</p>\n\n<h2>1. Install</h2>\n<ul>\n<li>Download the installer from the <a href=\"./#download\">download page</a> and run it.</li>\n<li>The installer checks your computer and gives it a score. If your computer is below the minimum, it tells you what is missing.</li>\n<li>Accept the terms of use, and Avatado installs with the Avatado Camera.</li>\n<li>If Windows says it protected your PC, click <b>More info</b>, then <b>Run anyway</b>. This happens with new apps.</li>\n</ul>\n\n<h2>2. The first start</h2>\n<ul>\n<li>A short guide opens. Choose the camera that watches you.</li>\n<li>Click <b>Calibrate</b> while you look at your screen as usual, relaxed. You can calibrate again any time from the right panel, or with <b>Ctrl+Shift+F2</b>.</li>\n<li>Choose your avatar. To add more, drop an Avatado file (<b>.tado</b>) onto the window, or use the Avatars page.</li>\n<li>Avatado picks a quality setting that suits your graphics card. You can change it in the <b>Quality</b> menu at the top.</li>\n</ul>\n\n<h2>3. Use it in your apps</h2>\n<ul>\n<li><b>Other apps with a camera list:</b> open <b>Outputs</b> at the top and turn on <b>Avatado Camera</b> (Windows asks once for permission). Then choose <b>Avatado Camera</b> as the camera in the app. Restart the app once if it does not see it.</li>\n<li><b>OBS Studio:</b> turn on <b>Spout2</b> in Outputs for an avatar with a see-through background (OBS needs the Spout2 plugin). Or capture the Avatado window: <b>Window</b> menu, mini window, and a green background for a chroma key.</li>\n</ul>\n\n<h2>4. Record, screenshots, hotkeys</h2>\n<ul>\n<li><b>F10</b> records a video, <b>F9</b> takes a screenshot. They are saved only on your computer.</li>\n<li>While you play a game: <b>Ctrl+Shift+1...9</b> for expressions, <b>Ctrl+Shift+F10</b> to record. You can change every hotkey in Settings.</li>\n</ul>\n\n<h2>5. Items from the shop</h2>\n<ul>\n<li>When you open an avatar, prop or background from the Avatado shop for the first time, Avatado asks for the license key from your purchase email.</li>\n<li>Type it once on each computer, up to 5 of your own. After that it works offline.</li>\n<li>Custom characters made for you need no key.</li>\n</ul>\n\n<h2>6. If something is not right</h2>\n<ul>\n<li><b>The avatar stutters:</b> choose a lower setting in the <b>Quality</b> menu, for example Fast.</li>\n<li><b>No camera picture:</b> close other apps that use the webcam, then choose the camera again in the right panel.</li>\n<li><b>Avatado Camera is missing in an app:</b> turn it on in Outputs, then restart that app.</li>\n<li><b>The avatar does not follow you well:</b> sit in good light, face the camera, and calibrate again.</li>\n<li><b>Updates:</b> Avatado tells you when a new version is out (Settings › Updates).</li>\n</ul>\n\n<h2>Help</h2>\n<p>In Avatado open <b>Settings › Support</b>: <b>Email support</b> writes to us with your system information, <b>Copy system info</b> copies it for a message. Or write to <a href=\"mailto:hello@avatado.com\">hello@avatado.com</a>.</p>"
+    },
+    "privacy": {
+      "docTitle": "Privacy Policy · Avatado",
+      "description": "Avatado privacy policy.",
+      "heading": "Privacy Policy",
+      "updated": "Last updated: 21 November 2026",
+      "body": "<p class=\"short\"><b>In short:</b> your camera image never leaves your computer. Avatado has no accounts, ads or tracking, and we never sell or share your data. The app only checks for a new version, and sends a crash report if you allow it.</p>\n\n<h2>Your camera</h2>\n<ul>\n<li>Face, body and hand tracking runs on your own computer. We never receive, upload or store your camera image.</li>\n<li>Recordings and screenshots are saved only on your computer, and only when you make them.</li>\n</ul>\n\n<h2>Crash reports</h2>\n<p>If Avatado closes unexpectedly, it asks you at the next start whether to send a report. In <b>Settings › Crash reports</b> you can choose <i>Ask me</i>, <i>Always</i> or <i>Never</i>.</p>\n<p>A report contains:</p>\n<ul>\n<li>the error and the Avatado version;</li>\n<li>your Windows version, graphics card and driver;</li>\n<li>what the app was doing at the time, for example which page was open;</li>\n<li>a memory snapshot of the app at the moment of the crash;</li>\n<li>the app's log files, with your Windows user name and computer name removed;</li>\n<li>your comment, if you write one;</li>\n<li>a random install number, so we can see whether several reports come from the same computer. It is not linked to your name.</li>\n</ul>\n<p>Reports are stored by <a href=\"https://sentry.io/privacy/\" rel=\"noopener\">Sentry</a> in its EU data region. We use them only to fix bugs, and Sentry deletes them after 90 days at the most.</p>\n\n<h2>What else the app does</h2>\n<ul>\n<li>The installer checks your computer (graphics card, processor, memory, webcam) to tell you whether Avatado will run. The result stays on your computer, in the Avatado folder.</li>\n<li>Avatars, props and backgrounds you add stay on your computer.</li>\n<li>At each start the app asks avatado.com for the number of the newest version. Nothing about you is sent with it; like any web request it carries your IP address, which GitHub, the site's host, records.</li>\n<li>Usage statistics: while the app runs, it sends us every few minutes a random number made for your computer (not linked to you), Avatado's version, your graphics card, your Windows version, the quality level and how many minutes it ran. Cloudflare, which carries these messages, tells us only your country; we do not keep your IP address. We use the numbers to see how many people use Avatado and on which computers. You can turn this off in Settings &gt; About &gt; Share anonymous usage statistics.</li>\n<li>Apart from this check, these statistics and the crash reports you allow, the app sends nothing to us.</li>\n</ul>\n\n<h2>Email and custom characters</h2>\n<p>When you write to us or order a custom character, we use your email address and what you send us (for example reference pictures) only to answer you and make your order. We keep it as long as the order and our records need it, and delete it when you ask.</p>\n\n<h2>This website</h2>\n<p>The site uses no cookies or ads. It counts visits with <a href=\"https://umami.is/privacy\" rel=\"noopener\">Umami</a>, a privacy-friendly analytics service that stores no personal data and cannot identify you. It is hosted on GitHub Pages, and GitHub records visitors' IP addresses for security (<a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" rel=\"noopener\">GitHub's privacy statement</a>). The fonts come from Google Fonts, so your browser connects to Google to load them.</p>\n\n<h2>Children</h2>\n<p>Avatado is not meant for children under 13.</p>\n\n<h2>Your rights</h2>\n<p>You can ask us what we hold about you, and ask us to correct or delete it. Write to <a href=\"mailto:hello@avatado.com\">hello@avatado.com</a>. If you live in the EU or the UK, you can also complain to your data protection authority.</p>\n\n<h2>Changes</h2>\n<p>We update this page when Avatado changes. The date at the top shows the last change.</p>\n\n<h2>Contact</h2>\n<p><a href=\"mailto:hello@avatado.com\">hello@avatado.com</a></p>"
+    },
+    "terms": {
+      "docTitle": "Terms of Use · Avatado",
+      "description": "Avatado terms of use.",
+      "heading": "Terms of Use",
+      "updated": "Last updated: 15 November 2026",
+      "body": "<p class=\"short\">By installing or using Avatado you agree to these terms. If you do not agree, do not install or use it.</p>\n\n<h2>Early access</h2>\n<p>Avatado is in early access and free. It may have bugs, and features may change or be removed. We may stop offering a version at any time.</p>\n\n<h2>Your license</h2>\n<p>We give you a personal, non-exclusive, non-transferable license to install Avatado on computers you own or control, and to use it for personal use.</p>\n<p><b>Commercial use needs a commercial license.</b> To get one, write to <a href=\"mailto:hello@avatado.com\">hello@avatado.com</a>.</p>\n\n<h2>Avatars and other content</h2>\n<ul>\n<li>Avatars, props and backgrounds from Avatado (.tado files) are licensed to you, not sold. You may use them inside Avatado for your own streams, videos and calls.</li>\n<li>You may not share, sell or give them away, or extract, convert or use them outside Avatado.</li>\n<li>For custom characters, what you may do with them is agreed with each order.</li>\n<li>Items bought in the Avatado shop work once you activate them with the license key from your purchase, on up to 5 computers of your own. If a purchase is refunded, its license stops working.</li>\n</ul>\n\n<h2>What you may not do</h2>\n<ul>\n<li>Copy, sell or share the app itself. Share the link to avatado.com instead.</li>\n<li>Reverse engineer or decompile Avatado, or get around the protection of the app or of .tado files.</li>\n<li>Use Avatado to pretend to be a real person without their permission, to deceive people, or for anything illegal, hateful or harassing.</li>\n</ul>\n\n<h2>Your content and the avatars you use</h2>\n<ul>\n<li>You choose the avatars, pictures and other content you use in Avatado, and how you use them. You are responsible for that, and for everything you show, say or do with an avatar.</li>\n<li>We are not responsible for how you use an avatar, or for any harm, claim or loss that comes from that use.</li>\n<li>If you add your own pictures, you must have the right to use them. We do not check them.</li>\n<li>What you record and stream is yours.</li>\n</ul>\n\n<h2>Other apps</h2>\n<p>Avatado works with apps like OBS Studio, Zoom and Discord. Their own terms apply to them.</p>\n\n<h2>No warranty</h2>\n<p>Avatado is provided \"as is\", without warranties of any kind, as far as the law allows.</p>\n\n<h2>Limitation of liability</h2>\n<p>As far as the law allows, we are not liable for indirect or consequential damage, lost data or lost income. Our total liability is limited to what you paid us for Avatado in the 12 months before the claim.</p>\n\n<h2>Ending</h2>\n<p>You can stop at any time by uninstalling Avatado. If you break these terms, your license ends.</p>\n\n<h2>Changes</h2>\n<p>We may update these terms. The date at the top shows the last change. If you keep using Avatado after a change, you accept the new terms.</p>\n\n<h2>Privacy</h2>\n<p>How we handle data is in our <a href=\"privacy.html\">Privacy Policy</a>.</p>\n\n<h2>Contact</h2>\n<p><a href=\"mailto:hello@avatado.com\">hello@avatado.com</a></p>"
+    }
+  },
+  "version": 1
+}
