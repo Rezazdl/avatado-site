@@ -9,6 +9,7 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
+  var trackQueue = [];
 
 
   // ------------------------------------------------------------ config: links
@@ -230,6 +231,7 @@
     return id ? 'https://i.ytimg.com/vi/' + id + '/' + (big ? 'maxresdefault' : 'mqdefault') + '.jpg' : '';
   }
   function playInto(box, v) {
+    track('Video: ' + v.title);
     box.innerHTML = '';
     var id = ytId(v.src), node;
     if (id) {
@@ -446,6 +448,50 @@
       item.classList.toggle('is-open', open);
     });
   });
+
+  // ------------------------------------------------------------ analytics: the site's own events for the admin's statistics
+  // Umami (cookieless) is loaded only when the admin turned it on; without it these calls do nothing.
+  $$('[data-download]').forEach(function (a) {
+    a.addEventListener('click', function () { track(CFG.downloadUrl ? 'Download' : 'Download button (no file yet)', { place: placeOf(a) }); });
+  });
+  $$('[data-play-demo]').forEach(function (a) { a.addEventListener('click', function () { track('Watch demo', { place: placeOf(a) }); }); });
+  ['discord', 'youtube', 'x'].forEach(function (k) {
+    $$('[data-' + k + ']').forEach(function (a) { a.addEventListener('click', function () { if (links[k]) track('Open: ' + ({ discord: 'Discord', youtube: 'YouTube', x: 'X' })[k]); }); });
+  });
+  $$('[data-mail]').forEach(function (a) {
+    a.addEventListener('click', function () { track(a.classList.contains('btn') && a.closest('#contact') ? 'Request character' : 'Email'); });
+  });
+  $$('.faq-q').forEach(function (q) {
+    q.addEventListener('click', function () { if (q.getAttribute('aria-expanded') === 'true') track('FAQ: ' + q.textContent.trim()); });
+  });
+  $$('[data-boop]').forEach(function (b) { b.addEventListener('click', function () { track('Boop the mascot'); }); });
+  if ('IntersectionObserver' in window) {
+    var SEEN = { cast: 'Characters', make: 'Ideas', videos: 'Videos', custom: 'Custom characters', download: 'Download', requirements: 'System requirements', help: 'FAQ' };
+    var seenIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { track('Seen: ' + SEEN[e.target.id]); seenIO.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -40% 0px' });
+    Object.keys(SEEN).forEach(function (id) { var n = document.getElementById(id); if (n && !n.hidden) seenIO.observe(n); });
+  }
+  function placeOf(el) {
+    var s = el.closest('#header, #mobile-menu, .hero, .hero-banner, #download, .site-footer, section');
+    return s ? (s.id || String(s.className).split(' ')[0]) : 'page';
+  }
+  // Events before the tracker has loaded wait for it (a few seconds at most).
+  function track(name, data) {
+    name = String(name).slice(0, 50);
+    var u = window.umami;
+    if (u && typeof u.track === 'function') { try { u.track(name, data); } catch (e) { /* never break the page */ } return; }
+    if (!document.querySelector('script[data-avatado-analytics]')) return;
+    trackQueue.push([name, data]);
+    if (trackQueue.length > 1) return;
+    var tries = 0, iv = setInterval(function () {
+      tries++;
+      if (window.umami && typeof window.umami.track === 'function') {
+        clearInterval(iv);
+        trackQueue.splice(0).forEach(function (q) { try { window.umami.track(q[0], q[1]); } catch (e) { /* ignore */ } });
+      } else if (tries > 40) { clearInterval(iv); trackQueue.length = 0; }
+    }, 250);
+  }
 
   // ------------------------------------------------------------ 3D upgrade (only when config.mascot.model is set)
   if (A.upgrade3D) A.upgrade3D();
