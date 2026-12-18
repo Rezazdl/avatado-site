@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quick Start · Avatado</title>
+<meta name="description" content="Avatado quick start.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+<meta name="theme-color" content="#F8F8F3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Manrope:wght@400;600;700&display=swap">
+<style>
+:root {
+  color-scheme: light;
+  --paper: #F8F8F3; --card: #FFFFFF; --ink: #0B1613; --ink-soft: #39403C; --line: #E0E5D8; --brand: #1A3A1F; --coral: #4B7225;
+  --gold: #F5C848; --lime: #C7D051;
+  --f-display: "Outfit", system-ui, sans-serif;
+  --f-body: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.65 var(--f-body); -webkit-font-smoothing: antialiased; }
+a { color: var(--brand); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 6px; }
+.wrap { max-width: 760px; margin-inline: auto; padding: 0 max(16px, env(safe-area-inset-left, 0px)) 0 max(16px, env(safe-area-inset-right, 0px)); }
+header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 22px; border-bottom: 1px solid var(--line); }
+.word { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+.word img { height: 34px; width: auto; display: block; }
+.word img + img { height: 18px; }
+header nav { display: flex; gap: 20px; font-weight: 600; font-size: .95rem; }
+header nav a { color: var(--ink-soft); text-decoration: none; }
+header nav a:hover, header nav a[aria-current] { color: var(--ink); }
+main { padding-block: 44px 64px; }
+h1 { font: 600 clamp(2.4rem, 7vw, 3.6rem)/1 var(--f-display); letter-spacing: -0.04em; margin: 0; }
+.updated { color: var(--ink-soft); margin: 10px 0 0; font-size: .95rem; }
+.short { background: var(--card); border: 1.5px solid var(--line); border-left: 5px solid var(--gold); border-radius: 12px; padding: 16px 20px; margin: 28px 0 8px; }
+h2 { font: 600 1.5rem/1.2 var(--f-display); letter-spacing: -0.02em; margin: 38px 0 10px; }
+p, ul { margin: 0 0 12px; }
+ul { padding-left: 1.25em; }
+li { margin-bottom: 6px; }
+footer { border-top: 1px solid var(--line); padding-block: 28px 40px; color: var(--ink-soft); font-size: .92rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
+footer a { color: inherit; text-decoration: none; }
+footer a:hover { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="word" href="./" aria-label="Avatado home"><img src="assets/brand/avatado-mark.svg" alt="" width="25" height="34"><img src="assets/brand/avatado-wordmark.svg" alt="Avatado" width="100" height="18"></a>
+  <nav aria-label="Legal"><a href="guide.html" aria-current="page">Guide</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</header>
+<main>
+<h1>Quick Start</h1>
+
+<p class="short">Avatado turns your face into your avatar for streams and videos. You need Windows 10 or 11, a webcam and a graphics card from the <a href="./#requirements">system requirements</a>.</p>
+
+<h2>1. Install</h2>
+<ul>
+<li>Download the installer from the <a href="./#download">download page</a> and run it.</li>
+<li>The installer checks your computer and gives it a score. If your computer is below the minimum, it tells you what is missing.</li>
+<li>Accept the terms of use, and Avatado installs with the Avatado Camera.</li>
+<li>If Windows says it protected your PC, click <b>More info</b>, then <b>Run anyway</b>. This happens with new apps.</li>
+</ul>
+
+<h2>2. The first start</h2>
+<ul>
+<li>A short guide opens. Choose the camera that watches you.</li>
+<li>Click <b>Calibrate</b> while you look at your screen as usual, relaxed. You can calibrate again any time from the right panel, or with <b>Ctrl+Shift+F2</b>.</li>
+<li>Choose your avatar. To add more, drop an Avatado file (<b>.tado</b>) onto the window, or use the Avatars page.</li>
+<li>Avatado picks a quality setting that suits your graphics card. You can change it in the <b>Quality</b> menu at the top.</li>
+</ul>
+
+<h2>3. Use it in your apps</h2>
+<ul>
+<li><b>Other apps with a camera list:</b> open <b>Outputs</b> at the top and turn on <b>Avatado Camera</b> (Windows asks once for permission). Then choose <b>Avatado Camera</b> as the camera in the app. Restart the app once if it does not see it.</li>
+<li><b>OBS Studio:</b> turn on <b>Spout2</b> in Outputs for an avatar with a see-through background (OBS needs the Spout2 plugin). Or capture the Avatado window: <b>Window</b> menu, mini window, and a green background for a chroma key.</li>
+</ul>
+
+<h2>4. Record, screenshots, hotkeys</h2>
+<ul>
+<li><b>F10</b> records a video, <b>F9</b> takes a screenshot. They are saved only on your computer.</li>
+<li>While you play a game: <b>Ctrl+Shift+1...9</b> for expressions, <b>Ctrl+Shift+F10</b> to record. You can change every hotkey in Settings.</li>
+</ul>
+
+<h2>5. Items from the shop</h2>
+<ul>
+<li>When you open an avatar, prop or background from the Avatado shop for the first time, Avatado asks for the license key from your purchase email.</li>
+<li>Type it once on each computer, up to 5 of your own. After that it works offline.</li>
+<li>Custom characters made for you need no key.</li>
+</ul>
+
+<h2>6. If something is not right</h2>
+<ul>
+<li><b>The avatar stutters:</b> choose a lower setting in the <b>Quality</b> menu, for example Fast.</li>
+<li><b>No camera picture:</b> close other apps that use the webcam, then choose the camera again in the right panel.</li>
+<li><b>Avatado Camera is missing in an app:</b> turn it on in Outputs, then restart that app.</li>
+<li><b>The avatar does not follow you well:</b> sit in good light, face the camera, and calibrate again.</li>
+<li><b>Updates:</b> Avatado tells you when a new version is out (Settings &rsaquo; Updates).</li>
+</ul>
+
+<h2>Help</h2>
+<p>In Avatado open <b>Settings &rsaquo; Support</b>: <b>Email support</b> writes to us with your system information, <b>Copy system info</b> copies it for a message. Or write to <a href="mailto:hello@avatado.com">hello@avatado.com</a>.</p>
+
+</main>
+<footer>
+  <span>© 2026 Avatado</span>
+  <nav aria-label="Footer"><a href="./">Home</a><a href="./#help">Help</a><a href="guide.html" aria-current="page">Guide</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</footer>
+</div>
+</body>
+</html>
