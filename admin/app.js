@@ -94,6 +94,8 @@ async function loadRemote() {
   const json = state.templates['content/site.json'];
   state.firstRun = !json;
   state.published = M.normalize(json ? JSON.parse(json) : M.contentFromFiles(state.templates));
+  // (a page that came after the last publish)
+  for (const p of M.PAGES) if (!state.published.pages[p] && state.templates[`${p}.html`]) state.published.pages[p] = M.extractPage(M.parseHtml(state.templates[`${p}.html`]));
 }
 
 function renderLogin(error) {
@@ -441,7 +443,7 @@ function viewOverview(el) {
     [vids > 0, `ویدیوهای دمو و آموزشی (${fa(vids)} از ${fa(c.videos.items.length)} لینک دارند)`, 'videos', 'ویدیوهای بدون لینک با برچسب «Soon» دیده می‌شوند.'],
     [!!castHas, 'عکس یا ویدیوی کاراکترها', 'cast', 'تا خالی است، بخش «The cast» روی سایت پنهان است.'],
     [!!(c.mascot.poster || c.mascot.model), 'کاراکتر اصلی (ماسکات)', 'top', 'فعلاً ماسکات موقت ساخته‌شده از لوگو نمایش داده می‌شود.'],
-    [!!(c.links.discord || c.links.youtube || c.links.x), 'لینک Discord، یوتیوب یا X', 'links', 'خالی‌ها روی سایت پنهان‌اند.'],
+    [M.NETWORKS.some((n) => c.links[n]), 'لینک شبکه‌های اجتماعی', 'links', 'خالی‌ها روی سایت پنهان‌اند.'],
     [!!(c.analytics.enabled && c.analytics.websiteId), 'آمار بازدید (Umami)', 'analytics', 'بدون آن تعداد بازدید و دانلود ثبت نمی‌شود.'],
     [!!s.umamiKey, 'نمایش آمار در ادمین (کلید API در این مرورگر)', 'settings', '']
   ];
@@ -624,8 +626,8 @@ function viewFooter(el) {
 
 function viewPages(el) {
   const pages = state.content.pages;
-  el.append(sectionHead('راهنما، حریم خصوصی، قوانین', 'سه صفحهٔ جدا: Quick start، Privacy Policy و Terms of Use.'));
-  const names = { guide: 'راهنمای شروع', privacy: 'حریم خصوصی', terms: 'قوانین استفاده' };
+  el.append(sectionHead('راهنما، تماس، حریم خصوصی، قوانین، بازپرداخت', 'صفحه‌های جدا: Quick start، Contact، Privacy Policy، Terms of Use و Refund Policy.'));
+  const names = { guide: 'راهنمای شروع', contact: 'تماس', privacy: 'حریم خصوصی', terms: 'قوانین استفاده', refund: 'بازپرداخت' };
   const tabs = h('div', { class: 'tabs', role: 'tablist' }, M.PAGES.filter((p) => pages[p]).map((p) => h('button', {
     type: 'button', role: 'tab', 'aria-selected': String(state.pageTab === p), onclick: () => { state.pageTab = p; renderView(); } }, names[p])));
   el.append(tabs);
@@ -645,9 +647,11 @@ function viewLinks(el) {
   el.append(sectionHead('لینک‌ها و ایمیل', 'ایمیل تماس و صفحه‌های اجتماعی. لینک‌های خالی روی سایت پنهان می‌شوند.'));
   el.append(panel('ایمیل', text(c.contact, 'email', { label: 'ایمیل تماس', type: 'email', help: 'همهٔ لینک‌های ایمیل و دکمهٔ «درخواست کاراکتر» به این آدرس می‌روند.' })));
   el.append(panel('شبکه‌ها',
-    text(c.links, 'discord', { label: 'Discord', type: 'url', placeholder: 'https://discord.gg/…' }),
     text(c.links, 'youtube', { label: 'YouTube', type: 'url', placeholder: 'https://www.youtube.com/@…' }),
     text(c.links, 'x', { label: 'X (Twitter)', type: 'url', placeholder: 'https://x.com/…' }),
+    text(c.links, 'discord', { label: 'Discord', type: 'url', placeholder: 'https://discord.gg/…' }),
+    text(c.links, 'instagram', { label: 'Instagram', type: 'url', placeholder: 'https://www.instagram.com/…' }),
+    text(c.links, 'tiktok', { label: 'TikTok', type: 'url', placeholder: 'https://www.tiktok.com/@…' }),
     note('این لینک‌ها در فایل version.json هم می‌روند تا برنامهٔ آواتادو هم از آن‌ها استفاده کند.')));
 }
 

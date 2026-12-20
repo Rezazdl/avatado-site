@@ -24,11 +24,11 @@ body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.
 a { color: var(--brand); text-underline-offset: 3px; }
 :focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 6px; }
 .wrap { max-width: 760px; margin-inline: auto; padding: 0 max(16px, env(safe-area-inset-left, 0px)) 0 max(16px, env(safe-area-inset-right, 0px)); }
-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 22px; border-bottom: 1px solid var(--line); }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px; padding-block: 22px; border-bottom: 1px solid var(--line); }
 .word { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
 .word img { height: 34px; width: auto; display: block; }
 .word img + img { height: 18px; }
-header nav { display: flex; gap: 20px; font-weight: 600; font-size: .95rem; }
+header nav { display: flex; flex-wrap: wrap; gap: 6px 18px; font-weight: 600; font-size: .95rem; }
 header nav a { color: var(--ink-soft); text-decoration: none; }
 header nav a:hover, header nav a[aria-current] { color: var(--ink); }
 main { padding-block: 44px 64px; }
@@ -49,13 +49,13 @@ footer a:hover { color: var(--ink); }
 <div class="wrap">
 <header>
   <a class="word" href="./" aria-label="Avatado home"><img src="assets/brand/avatado-mark.svg" alt="" width="25" height="34"><img src="assets/brand/avatado-wordmark.svg" alt="Avatado" width="100" height="18"></a>
-  <nav aria-label="Legal"><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a></nav>
+  <nav aria-label="Pages"><a href="guide.html">Guide</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="contact.html">Contact</a></nav>
 </header>
 <main>
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 21 November 2026</p>
+<p class="updated">Last updated: 20 December 2026</p>
 
-<p class="short"><b>In short:</b> your camera image never leaves your computer. Avatado has no accounts, ads or tracking, and we never sell or share your data. The app only checks for a new version, and sends a crash report if you allow it.</p>
+<p class="short"><b>In short:</b> your camera image never leaves your computer. Avatado has no ads or tracking, and we never sell your data. The app checks for a new version, sends anonymous usage statistics (you can turn them off) and a crash report if you allow it. If you use the shop, we keep your purchase email, your coins and your items.</p>
 
 <h2>Your camera</h2>
 <ul>
@@ -83,7 +83,18 @@ footer a:hover { color: var(--ink); }
 <li>Avatars, props and backgrounds you add stay on your computer.</li>
 <li>At each start the app asks avatado.com for the number of the newest version. Nothing about you is sent with it; like any web request it carries your IP address, which GitHub, the site's host, records.</li>
 <li>Usage statistics: while the app runs, it sends us every few minutes a random number made for your computer (not linked to you), Avatado's version, your graphics card, your Windows version, the quality level and how many minutes it ran. Cloudflare, which carries these messages, tells us only your country; we do not keep your IP address. We use the numbers to see how many people use Avatado and on which computers. You can turn this off in Settings &gt; About &gt; Share anonymous usage statistics.</li>
-<li>Apart from this check, these statistics and the crash reports you allow, the app sends nothing to us.</li>
+<li>Stream reactions are off until you turn them on. Then the app reads the public chat of the Twitch channel you typed in, straight from Twitch and without an account. We receive nothing of it; Twitch sees your IP address, as when you open a chat in your browser.</li>
+<li>If you use an iPhone as your camera, it sends your face's movement to your computer over your own network, not through us.</li>
+<li>Apart from this check, these statistics, the crash reports you allow and the shop (below, only if you use it), the app sends nothing to us.</li>
+</ul>
+
+<h2>The shop and coins</h2>
+<ul>
+<li>When you buy coins, <a href="https://gumroad.com/privacy" rel="noopener">Gumroad</a> handles the payment. We never see your card or PayPal details. Gumroad gives us your email address, what you bought and its license key.</li>
+<li>When you add your key in Avatado, the app sends the key and a device number to our shop server. The device number is made from your computer's IDs and cannot be turned back into them.</li>
+<li>The shop server keeps: your email address, your coin balance and its history, the items you unlocked, your computers (up to 5, as device numbers) and your sign-ins (only in a scrambled form). It runs on <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare</a>, which stores the data in Europe.</li>
+<li>Every 14 days Avatado asks the shop whether your items are still yours. Once a day the shop asks Gumroad whether a coin purchase was refunded.</li>
+<li>We use this only to run the shop and to help you with it. We keep it while you have coins or items, and as long as tax and accounting rules require. You can ask us to delete it; your coins and items are then gone too.</li>
 </ul>
 
 <h2>Email and custom characters</h2>
@@ -106,7 +117,7 @@ footer a:hover { color: var(--ink); }
 </main>
 <footer>
   <span>© 2026 Avatado</span>
-  <nav aria-label="Footer"><a href="./">Home</a><a href="./#help">Help</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a></nav>
+  <nav aria-label="Footer"><a href="./">Home</a><a href="./#help">Help</a><a href="guide.html">Guide</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="contact.html">Contact</a></nav>
 </footer>
 </div>
 </body>

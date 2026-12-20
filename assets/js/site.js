@@ -20,7 +20,7 @@
     if (a.classList.contains('mail') || /@/.test(a.textContent)) a.textContent = CFG.contactEmail;
   });
   var links = CFG.links || {};
-  ['discord', 'youtube', 'x'].forEach(function (k) {
+  ['youtube', 'x', 'discord', 'instagram', 'tiktok'].forEach(function (k) {
     if (!links[k]) return;
     $$('[data-' + k + ']').forEach(function (a) { a.href = links[k]; a.rel = 'noopener'; a.target = '_blank'; });
     $$('[data-' + k + '-line]').forEach(function (n) { n.hidden = false; });
@@ -455,8 +455,8 @@
     a.addEventListener('click', function () { track(CFG.downloadUrl ? 'Download' : 'Download button (no file yet)', { place: placeOf(a) }); });
   });
   $$('[data-play-demo]').forEach(function (a) { a.addEventListener('click', function () { track('Watch demo', { place: placeOf(a) }); }); });
-  ['discord', 'youtube', 'x'].forEach(function (k) {
-    $$('[data-' + k + ']').forEach(function (a) { a.addEventListener('click', function () { if (links[k]) track('Open: ' + ({ discord: 'Discord', youtube: 'YouTube', x: 'X' })[k]); }); });
+  ['youtube', 'x', 'discord', 'instagram', 'tiktok'].forEach(function (k) {
+    $$('[data-' + k + ']').forEach(function (a) { a.addEventListener('click', function () { if (links[k]) track('Open: ' + ({ discord: 'Discord', youtube: 'YouTube', x: 'X', instagram: 'Instagram', tiktok: 'TikTok' })[k]); }); });
   });
   $$('[data-mail]').forEach(function (a) {
     a.addEventListener('click', function () { track(a.classList.contains('btn') && a.closest('#contact') ? 'Request character' : 'Email'); });

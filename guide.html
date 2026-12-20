@@ -24,11 +24,11 @@ body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.
 a { color: var(--brand); text-underline-offset: 3px; }
 :focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 6px; }
 .wrap { max-width: 760px; margin-inline: auto; padding: 0 max(16px, env(safe-area-inset-left, 0px)) 0 max(16px, env(safe-area-inset-right, 0px)); }
-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 22px; border-bottom: 1px solid var(--line); }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px; padding-block: 22px; border-bottom: 1px solid var(--line); }
 .word { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
 .word img { height: 34px; width: auto; display: block; }
 .word img + img { height: 18px; }
-header nav { display: flex; gap: 20px; font-weight: 600; font-size: .95rem; }
+header nav { display: flex; flex-wrap: wrap; gap: 6px 18px; font-weight: 600; font-size: .95rem; }
 header nav a { color: var(--ink-soft); text-decoration: none; }
 header nav a:hover, header nav a[aria-current] { color: var(--ink); }
 main { padding-block: 44px 64px; }
@@ -49,7 +49,7 @@ footer a:hover { color: var(--ink); }
 <div class="wrap">
 <header>
   <a class="word" href="./" aria-label="Avatado home"><img src="assets/brand/avatado-mark.svg" alt="" width="25" height="34"><img src="assets/brand/avatado-wordmark.svg" alt="Avatado" width="100" height="18"></a>
-  <nav aria-label="Legal"><a href="guide.html" aria-current="page">Guide</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+  <nav aria-label="Pages"><a href="guide.html" aria-current="page">Guide</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="contact.html">Contact</a></nav>
 </header>
 <main>
 <h1>Quick Start</h1>
@@ -66,10 +66,10 @@ footer a:hover { color: var(--ink); }
 
 <h2>2. The first start</h2>
 <ul>
-<li>A short guide opens. Choose the camera that watches you.</li>
+<li>A short guide opens. Avatado finds your webcam by itself; you can choose another one there.</li>
 <li>Click <b>Calibrate</b> while you look at your screen as usual, relaxed. You can calibrate again any time from the right panel, or with <b>Ctrl+Shift+F2</b>.</li>
 <li>Choose your avatar. To add more, drop an Avatado file (<b>.tado</b>) onto the window, or use the Avatars page.</li>
-<li>Avatado picks a quality setting that suits your graphics card. You can change it in the <b>Quality</b> menu at the top.</li>
+<li>Avatado picks a quality setting that suits your graphics card. You can change it with <b>Quality</b> under Output, on the right.</li>
 </ul>
 
 <h2>3. Use it in your apps</h2>
@@ -84,16 +84,25 @@ footer a:hover { color: var(--ink); }
 <li>While you play a game: <b>Ctrl+Shift+1...9</b> for expressions, <b>Ctrl+Shift+F10</b> to record. You can change every hotkey in Settings.</li>
 </ul>
 
-<h2>5. Items from the shop</h2>
+<h2>5. Poses, stickers and your stream</h2>
 <ul>
-<li>When you open an avatar, prop or background from the Avatado shop for the first time, Avatado asks for the license key from your purchase email.</li>
-<li>Type it once on each computer, up to 5 of your own. After that it works offline.</li>
+<li><b>Pose:</b> some avatars can sit or stand. Choose it on the Avatars page, or switch with <b>Ctrl+Shift+F7</b>.</li>
+<li><b>Stickers:</b> open <b>Stickers</b> and add a sticker pack (a <b>.tado</b> file). Click a sticker to play it, or use its hotkey.</li>
+<li><b>Stream reactions:</b> on the Stickers page, type the name of your Twitch channel and turn on <b>React to my stream</b>. Subs, bits, donations and raids then play a sticker. No login is needed.</li>
+</ul>
+
+<h2>6. Items from the shop</h2>
+<ul>
+<li>Open <b>Shop</b> in Avatado. Items cost coins: buy a coin pack with <b>Buy coins</b>, then press <b>Add key</b> and paste the key from your purchase email.</li>
+<li>Click an item to unlock it. It downloads and goes into your library.</li>
+<li><b>Try</b> wears an item for free, with "avatado.com" over the picture until you unlock it.</li>
+<li>The same key signs you in on up to 5 computers of your own; items you unlocked install again there. Refunds: see the <a href="refund.html">Refund Policy</a>.</li>
 <li>Custom characters made for you need no key.</li>
 </ul>
 
-<h2>6. If something is not right</h2>
+<h2>7. If something is not right</h2>
 <ul>
-<li><b>The avatar stutters:</b> choose a lower setting in the <b>Quality</b> menu, for example Fast.</li>
+<li><b>The avatar stutters:</b> choose a lower <b>Quality</b> under Output, for example Fast.</li>
 <li><b>No camera picture:</b> close other apps that use the webcam, then choose the camera again in the right panel.</li>
 <li><b>Avatado Camera is missing in an app:</b> turn it on in Outputs, then restart that app.</li>
 <li><b>The avatar does not follow you well:</b> sit in good light, face the camera, and calibrate again.</li>
@@ -101,11 +110,11 @@ footer a:hover { color: var(--ink); }
 </ul>
 
 <h2>Help</h2>
-<p>In Avatado open <b>Settings › Support</b>: <b>Email support</b> writes to us with your system information, <b>Copy system info</b> copies it for a message. Or write to <a href="mailto:hello@avatado.com">hello@avatado.com</a>.</p>
+<p>In Avatado open <b>Settings › Support</b>: <b>Email support</b> writes to us with your system information, <b>Copy system info</b> copies it for a message. Or see <a href="contact.html">Contact</a>.</p>
 </main>
 <footer>
   <span>© 2026 Avatado</span>
-  <nav aria-label="Footer"><a href="./">Home</a><a href="./#help">Help</a><a href="guide.html" aria-current="page">Guide</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+  <nav aria-label="Footer"><a href="./">Home</a><a href="./#help">Help</a><a href="guide.html" aria-current="page">Guide</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="contact.html">Contact</a></nav>
 </footer>
 </div>
 </body>

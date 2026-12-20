@@ -4,7 +4,10 @@
 // assets/js/config.js and version.json - so the published site stays plain static HTML (fast, indexable, no runtime CMS).
 
 export const SITE_ORIGIN = 'https://avatado.com/';
-export const PAGES = ['guide', 'privacy', 'terms'];
+export const PAGES = ['guide', 'contact', 'privacy', 'terms', 'refund'];
+/** The social networks: links key -> address ('' = hidden on the site). */
+export const NETWORKS = ['youtube', 'x', 'discord', 'instagram', 'tiktok'];
+const networkLinks = (l) => Object.fromEntries(NETWORKS.map((k) => [k, clean(l?.[k] || '')]));
 export const SECTION_IDS = { cast: 'cast', platforms: null, make: 'make', videos: 'videos', custom: 'custom', privacy: 'privacy', faq: 'help' };
 
 /* ------------------------------------------------------------------ small DOM helpers */
@@ -43,7 +46,7 @@ export function serialize(doc) {
 /* ------------------------------------------------------------------ safe HTML for rich fields */
 const INLINE_TAGS = new Set(['B', 'STRONG', 'I', 'EM', 'A', 'BR', 'CODE']);
 const BLOCK_TAGS = new Set(['H2', 'H3', 'P', 'UL', 'OL', 'LI', ...INLINE_TAGS]);
-const KEEP_ATTRS = { A: ['href', 'data-mail', 'data-show-tutorials', 'data-discord', 'data-youtube', 'data-x'], P: ['class'] };
+const KEEP_ATTRS = { A: ['href', 'data-mail', 'data-show-tutorials', 'data-discord', 'data-youtube', 'data-x', 'data-instagram', 'data-tiktok'], P: ['class'] };
 
 /** Keeps only simple formatting (inline: bold, italic, links; block: + headings, paragraphs, lists). */
 export function sanitizeHtml(html, block = false) {
@@ -183,7 +186,7 @@ export function extractIndex(doc) {
     copyright: txt(fb[0]), tagline: txt(fb[1])
   };
   c.contact = { email: (/mailto:([^?"]+)/.exec($('[data-mail]', doc)?.getAttribute('href') || '') || [])[1] || 'hello@avatado.com' };
-  c.links = { discord: '', youtube: '', x: '' };
+  c.links = networkLinks({});
   const an = $('script[data-avatado-analytics]', doc);
   c.analytics = {
     enabled: !!an, websiteId: an?.getAttribute('data-website-id') || '',
@@ -197,7 +200,7 @@ export function mergeConfig(c, cfg) {
   if (!cfg) return c;
   c.download.url = cfg.downloadUrl || '';
   if (cfg.contactEmail) c.contact.email = cfg.contactEmail;
-  c.links = { discord: cfg.links?.discord || '', youtube: cfg.links?.youtube || '', x: cfg.links?.x || '' };
+  c.links = networkLinks(cfg.links);
   const m = cfg.mascot || {};
   c.mascot = { poster: m.poster || '', model: m.model || '', morphMap: m.morphMap || {}, landmarks: m.landmarks || [], camera: m.camera || c.mascot.camera };
   Object.assign(c.banner, { video: cfg.hero?.video || '', videoMobile: cfg.hero?.videoMobile || '', poster: cfg.hero?.poster || '' });
@@ -370,7 +373,7 @@ function applyLinks(doc, c) {
     a.setAttribute('href', 'mailto:' + email + (subj ? '?subject=' + encodeURIComponent(subj) : ''));
     if (/@/.test(a.textContent)) a.textContent = email;
   });
-  for (const k of ['discord', 'youtube', 'x']) {
+  for (const k of NETWORKS) {
     const link = clean(c.links[k]);
     $$(`[data-${k}]`, doc).forEach((a) => {
       a.setAttribute('href', link || '#');
@@ -423,7 +426,7 @@ export function configJs(c) {
   const cfg = {
     downloadUrl: clean(c.download.url),
     contactEmail: clean(c.contact.email),
-    links: { discord: clean(c.links.discord), youtube: clean(c.links.youtube), x: clean(c.links.x) },
+    links: networkLinks(c.links),
     mascot: { poster: c.mascot.poster || '', model: c.mascot.model || '', morphMap: c.mascot.morphMap || {}, landmarks: c.mascot.landmarks || [], camera: c.mascot.camera },
     hero: { video: c.banner.video || '', videoMobile: c.banner.videoMobile || '', poster: c.banner.poster || '' },
     cast: { image: c.cast.image || '', video: c.cast.video || '', alt: c.cast.alt || 'The Avatado characters together' },
@@ -444,7 +447,7 @@ export function configJs(c) {
 export function versionJson(c) {
   return JSON.stringify({
     version: clean(c.release.version), url: clean(c.release.url), notes: c.release.notes || '', about: clean(c.release.about),
-    links: { discord: clean(c.links.discord), youtube: clean(c.links.youtube), x: clean(c.links.x) }
+    links: networkLinks(c.links)
   }, null, 2) + '\n';
 }
 
@@ -465,7 +468,7 @@ export function contentFromFiles(files) {
 export function normalize(c) {
   const d = (obj, key, v) => { if (obj[key] === undefined || obj[key] === null) obj[key] = v; };
   d(c, 'version', 1);
-  d(c, 'links', { discord: '', youtube: '', x: '' });
+  c.links = networkLinks(c.links);
   d(c, 'release', { version: '1.0', url: 'avatado.com/#download', notes: '', about: '' });
   d(c, 'analytics', { enabled: false, websiteId: '', scriptUrl: 'https://cloud.umami.is/script.js', domains: 'avatado.com,www.avatado.com' });
   d(c, 'pages', {});

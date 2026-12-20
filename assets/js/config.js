@@ -3,12 +3,14 @@
   Edit the site there: this file is generated from content/site.json on every publish.
 */
 window.AVATADO_CONFIG = {
-  "downloadUrl": "",
+  "downloadUrl": "https://github.com/Rezazdl/avatado-site/releases/download/v1.0/AvatadoSetup-1.0.exe",
   "contactEmail": "hello@avatado.com",
   "links": {
-    "discord": "",
     "youtube": "",
-    "x": ""
+    "x": "",
+    "discord": "",
+    "instagram": "",
+    "tiktok": ""
   },
   "mascot": {
     "poster": "",
