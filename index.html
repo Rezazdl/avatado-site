@@ -1,386 +1,107 @@
 <!doctype html>
-<html lang="en" class="no-js has-banner">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Avatado — Your webcam. Your character.</title>
-<meta name="description" content="Avatado moves a 3D character with your face, head, hands and every finger from an ordinary webcam, in real time. Stream, record reactions and make videos on Windows 10 and 11.">
-<meta name="theme-color" content="#F8F8F3">
-<link rel="canonical" href="https://avatado.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Avatado">
-<meta property="og:title" content="Avatado — Your webcam. Your character.">
-<meta property="og:description" content="A real-time avatar app for Windows. Face, head, hands and fingers from an ordinary webcam.">
-<meta property="og:url" content="https://avatado.com/">
-<meta property="og:image" content="https://avatado.com/assets/brand/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
-<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&amp;family=Manrope:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
-<link rel="stylesheet" href="assets/css/site.css">
-<script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
-<script src="assets/js/config.js" defer=""></script>
-<script src="assets/js/mascot-svg.js" defer=""></script>
-<script src="assets/js/mascot.js" defer=""></script>
-<script src="assets/js/site.js" defer=""></script>
-<script defer="" src="https://cloud.umami.is/script.js" data-website-id="4158cb44-0aab-4a71-b2ae-c05c0c184445" data-domains="avatado.com,www.avatado.com" data-avatado-analytics=""></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Avatado: your webcam, a live 3D character</title>
+<meta name="description" content="Avatado turns your webcam into a live 3D character that moves when you move. For streams, videos and lessons. Windows 10 and 11.">
+<meta property="og:title" content="Avatado: your webcam, a live 3D character"><meta property="og:description" content="Be on camera without being on camera."><meta property="og:image" content="https://avatado.com/assets/brand/og-image.png">
+<link rel="icon" href="favicon.svg"><link rel="preload" href="assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/css/home.css"><link rel="canonical" href="https://avatado.com/"><link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png"><script defer src="https://cloud.umami.is/script.js" data-website-id="4158cb44-0aab-4a71-b2ae-c05c0c184445" data-domains="avatado.com,www.avatado.com"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="site-header" id="header">
-  <div class="container bar">
-    <a class="brand" href="#top" aria-label="Avatado home">
-      <img class="brand-mark" src="assets/brand/avatado-mark.svg" alt="" width="29" height="40">
-      <img class="brand-word" src="assets/brand/avatado-wordmark.svg" alt="Avatado" width="117" height="21">
-      <img class="brand-word brand-word-light" src="assets/brand/avatado-wordmark-white.svg" alt="" width="117" height="21">
-    </a>
-    <nav class="nav" aria-label="Main">
-      <ul class="nav-links">
-        <li><a href="#cast">Characters</a></li>
-        <li><a href="#videos">Videos</a></li>
-        <li><a href="#custom">Custom</a></li>
-        <li><a href="#help">Help</a></li>
-      </ul>
-      <a class="btn btn-primary btn-small" href="#download" data-download="">Download</a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu"><span class="bars" aria-hidden="true"></span>Menu</button>
-    </nav>
-  </div>
-  <span class="scroll-line" aria-hidden="true"></span>
-</header>
-<div class="mobile-menu" id="mobile-menu">
-  <nav aria-label="Mobile">
-    <ul>
-      <li><a href="#cast">Characters</a></li>
-      <li><a href="#videos">Videos</a></li>
-      <li><a href="#custom">Custom characters</a></li>
-      <li><a href="#help">Help</a></li>
-    </ul>
-    <a class="btn btn-primary btn-large" href="#download" data-download="">Download for Windows</a>
-  </nav>
-</div>
-
+<header class="nav" id="nav"><a class="brand" href="#top" aria-label="Avatado, back to top"><img src="assets/brand/avatado-mark.svg" alt="" width="30" height="41"><span>Avatado</span></a>
+<nav aria-label="Main"><a href="#characters">Characters</a><a href="#videos">Videos</a><a href="#voices">Voices</a><a href="#custom">Custom</a><a href="#howto">How-to</a><a href="#help">Help</a></nav><a class="btn small" data-dl data-umami-event="Download" href="#download">Download</a><button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button></header>
+<div class="menu" id="menu" hidden><nav aria-label="Menu"><a href="#try">Try it</a><a href="#characters">Characters</a><a href="#videos">Videos</a><a href="#voices">Voices</a><a href="#order">Order yours</a><a href="#howto">How-to</a><a href="#help">Help</a></nav></div>
 <main id="main">
 
-  <!-- ============ Banner: full-width demo video (config.hero.video) ============ -->
-  <section class="hero-banner" id="top" aria-label="Avatado demo">
-    <div class="banner-media" id="banner-media">
-      <a class="banner-empty" href="#videos" data-play-demo="">
-        <span class="banner-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8.5 5.8v12.4L18.6 12z"></path></svg></span>
-        <span class="label">Demo reel · coming soon</span>
-      </a>
-    </div>
-    <div class="banner-scrim" aria-hidden="true"></div>
-    <button class="banner-sound" type="button" data-play-demo="" hidden=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.8v12.4L18.6 12z"></path></svg>Watch with sound</button>
-    <button class="banner-pause" type="button" aria-pressed="false" hidden="">
-      <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"></path></svg>
-      <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.8v12.4L18.6 12z"></path></svg>
-      <span class="sr-only">Pause the banner video</span>
-    </button>
-  </section>
+<section class="hero" id="top">
+  <canvas id="heroC" aria-hidden="true"></canvas>
+  <div class="copy"><h1 id="bTitle"><span>Be on camera</span> <span>without being</span> <span>on camera.</span></h1>
+  <p id="bText">You talk, laugh and move. They see a 3D character that is only yours.</p>
+  <div class="row"><a class="btn" href="#order">Order your character</a><button class="first" data-cam>Try it first</button></div><small>Free app. No account.</small></div>
+  <div class="tabs" role="group" aria-label="Who it is for"><span id="tabs"></span><button id="bHold" aria-label="Pause the banner"></button></div>
+</section>
 
-  <!-- ============ Hero: headline + the live mascot ============ -->
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <p class="hero-eyebrow label"><span class="dot" aria-hidden="true"></span>Early access · Windows 10 &amp; 11</p>
-        <h1 class="hero-title" id="hero-title">
-          <span class="line line-1">Your webcam.</span>
-          <span class="line line-2">Your <span class="sr-only">character.</span><span class="rotator" aria-hidden="true"><span class="rot-word is-on">character.</span><span class="rot-word">alter ego.</span><span class="rot-word">co-host.</span><span class="rot-word">stage name.</span><span class="rot-word">avocado.</span></span></span>
-        </h1>
-        <p class="lede hero-lede">Live 3D characters for streams and videos. Just a webcam.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary btn-large" href="#download" data-download="" data-excite="">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>
-            Download for Windows
-          </a>
-          <a class="play-link" href="#videos" data-play-demo=""><span class="play-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8.5 5.8v12.4L18.6 12z"></path></svg></span>Watch the demo</a>
-        </div>
-      </div>
+<section class="try" id="try">
+  <div class="head"><h2>Make a face.</h2><p>It makes it back. This is a small taste, running in your browser. The app adds your body, hands and fingers.</p></div>
+  <div class="mirror"><figure class="you"><canvas id="dots" aria-label="Tracking points on a face"></canvas><figcaption id="camState">You</figcaption></figure><figure class="it"><canvas id="itC" aria-label="The avocado copying the face"></canvas><figcaption>Everyone else sees</figcaption></figure></div>
+  <div class="bar"><button class="btn sun" data-cam id="camB">Use my camera</button><button class="btn line" id="clip" hidden>Record a 5 s clip</button><div class="faces" id="faces" role="group" aria-label="Or pick a face"><span>or pick a face</span><button data-p="smile">Smile</button><button data-p="wink">Wink</button><button data-p="laugh">Laugh</button><button data-p="gasp">Gasp</button><button data-p="grumble">Grumble</button></div></div>
+  <p class="note">Your picture stays on this page. Nothing is uploaded, and only the dots are drawn.</p>
+  <p class="next">That was our avocado. <a href="#order">Now imagine yours.</a></p>
+  <video id="cam" playsinline muted hidden></video>
+</section>
 
-      <div class="stage hero-stage" id="hero-stage" data-mascot-3d="">
-        <div class="stage-card" aria-hidden="true"></div>
-        <svg class="stage-pixels" viewBox="0 0 100 100" aria-hidden="true"><path class="px-cut" d="M-3.00 -1.20Q-3.00 -3.00 -1.20 -3.00L64.20 -3.00Q66.00 -3.00 66.00 -1.20L66.00 14.20Q66.00 16.00 64.20 16.00L61.80 16.00Q60.00 16.00 60.00 14.20L60.00 10.80Q60.00 9.00 58.20 9.00L54.80 9.00Q53.00 9.00 53.00 10.80L53.00 23.20Q53.00 25.00 51.20 25.00L49.80 25.00Q48.00 25.00 48.00 23.20L48.00 22.80Q48.00 21.00 46.20 21.00L43.80 21.00Q42.00 21.00 42.00 22.80L42.00 36.20Q42.00 38.00 40.20 38.00L37.80 38.00Q36.00 38.00 36.00 36.20L36.00 31.80Q36.00 30.00 34.20 30.00L30.80 30.00Q29.00 30.00 29.00 31.80L29.00 46.20Q29.00 48.00 27.20 48.00L25.80 48.00Q24.00 48.00 24.00 46.20L24.00 44.80Q24.00 43.00 22.20 43.00L19.80 43.00Q18.00 43.00 18.00 44.80L18.00 56.20Q18.00 58.00 16.20 58.00L12.80 58.00Q11.00 58.00 11.00 56.20L11.00 50.80Q11.00 49.00 9.20 49.00L7.80 49.00Q6.00 49.00 6.00 50.80L6.00 61.20Q6.00 63.00 4.20 63.00L1.80 63.00Q0.00 63.00 -1.50 63.00L-1.50 63.00Q-3.00 63.00 -3.00 61.20Z"></path><rect class="px-cut" x="57" y="13" width="5" height="5" rx="1.4"></rect><rect class="px-cut" x="21" y="46" width="4.5" height="4.5" rx="1.4"></rect><rect class="px" x="55" y="0" width="8" height="8" rx="1.92" style="--dx:-20px;--dy:-32px;--r:40deg;--t:7.6s;--dl:0s"></rect><rect class="px" x="37" y="26" width="8" height="8" rx="1.92" style="--dx:-32px;--dy:-24px;--r:-35deg;--t:8.4s;--dl:-2.4s"></rect><rect class="px" x="19" y="48" width="9" height="9" rx="2.16" style="--dx:-36px;--dy:-12px;--r:30deg;--t:7.9s;--dl:-4.6s"></rect><rect class="px" x="1" y="52" width="7" height="7" rx="1.68" style="--dx:-26px;--dy:-6px;--r:-25deg;--t:7s;--dl:-1.3s"></rect><rect class="px" x="44" y="12" width="6" height="6" rx="1.44" style="--dx:-16px;--dy:-38px;--r:50deg;--t:6.6s;--dl:-5.8s"></rect><rect class="px" x="12" y="41" width="5" height="5" rx="1.2" style="--dx:-22px;--dy:-28px;--r:35deg;--t:7.3s;--dl:-3.5s"></rect></svg>
-        <div class="stage-sun" aria-hidden="true"></div>
-        <div class="stage-floor" aria-hidden="true"></div>
-        <div class="pf-host" role="img" aria-label="The Avatado mascot">
-          <img class="pf-poster" src="assets/brand/avatado-mark.svg" alt="" width="530" height="734">
-        </div>
-        <div class="viewfinder" aria-hidden="true">
-          <i></i><i></i><i></i><i></i>
-          <div class="readout"><span class="rec">Tracking</span><span><b>smile</b><em data-ro="smile">0.00</em></span><span><b>blink</b><em data-ro="blink">0.00</em></span><span><b>gaze</b><em data-ro="gaze">+0.00</em></span></div>
-        </div>
-        <div class="camframe" aria-hidden="true">
-          <span class="cf-rec"><i></i>REC <em data-rec-time="">00:00:00</em></span>
-          <span class="cf-cam">Avatado Camera · 1080p</span>
-        </div>
-        <button class="boop" type="button" data-boop="" aria-label="Boop the mascot"></button>
-      </div>
-    </div>
-  </section>
+<section class="characters" id="characters">
+  <h2>Who’s on camera today?</h2>
+  <div class="who"><span class="name" id="whoName" aria-live="polite"></span><canvas id="whoC" aria-hidden="true"></canvas><img id="whoCut" alt="" hidden><video id="whoVid" muted loop playsinline hidden></video></div>
+  <ul class="roster" id="roster" aria-label="Characters"></ul>
+</section>
 
-  <!-- ============ The cast: group shot (config.cast.image / video) or a lineup of cut-outs (config.characters) ============ -->
-  <section class="cast" id="cast" aria-labelledby="cast-title" data-cast="">
-    <div class="container cast-head">
-      <p class="label">The cast</p>
-      <h2 id="cast-title" class="words">Studio-made. Camera-ready.</h2>
-      <p class="cast-tags">Face, hands &amp; fingers rigged · Fur and hair that bounce · Made by the Avatado studio</p>
-    </div>
-    <div class="cast-stage" id="cast-stage">
-      <div class="cast-sun" aria-hidden="true"></div>
-      <div class="cast-floor" aria-hidden="true"></div>
-      <div class="cast-line" id="cast-line"></div>
-      <p class="cast-slot" hidden=""><b>Group shot of your characters goes here</b><span>config.cast.image · or one cut-out per character in config.characters</span></p>
-    </div>
-  </section>
+<section class="where" id="where">
+  <div class="head"><h2>Pick it like any other webcam.</h2><div class="picker" aria-label="Example of a camera menu"><span>Camera</span><ul><li>Integrated Webcam</li><li class="on">Avatado Camera</li></ul></div></div>
+  <div class="uses" id="uses">
+    <button class="use on" data-u="stream" aria-expanded="true"><canvas></canvas><b>Streams</b><i>Chat will have opinions.</i><span class="live">Live</span><ul class="chat" aria-hidden="true"></ul></button>
+    <button class="use" data-u="short" aria-expanded="false"><canvas></canvas><b>Shorts</b><i>Your face, but louder.</i></button>
+    <button class="use" data-u="lesson" aria-expanded="false"><canvas></canvas><b>Kids’ lessons</b><i>A teacher they remember.</i></button>
+    <button class="use" data-u="ad" aria-expanded="false"><canvas></canvas><b>Brand videos</b><i>A mascot that can talk.</i></button>
+  </div>
+  <p class="note">Works with OBS Studio, Streamlabs and the apps you go live from.</p>
+</section>
 
-  <!-- ============ Platforms ============ -->
-  <section class="platforms" aria-labelledby="platforms-title">
-    <div class="container grid">
-      <h2 class="label" id="platforms-title">Shows up as a webcam in</h2>
-      <ul class="platform-list">
-        <li>OBS Studio</li><li>Streamlabs</li><li>Twitch</li><li>YouTube</li><li>TikTok LIVE</li>
-      </ul>
-      <p class="fine">Product names belong to their owners; Avatado isn't affiliated with them.</p>
-    </div>
-  </section>
+<section class="videos" id="videos">
+  <h2>See it move.</h2>
+  <div class="cinema"><div class="player fresh" id="player"><canvas id="pC" aria-label="Demo video"></canvas><video id="pVid" controls playsinline preload="none" hidden></video><button class="big" id="pBig"></button><div class="ctl"><button id="pTgl" aria-label="Play"></button><input type="range" id="pRng" min="0" max="1000" value="0" aria-label="Position in the video"><span id="pTime"></span></div></div>
+  <ol class="demos" id="demos" aria-label="Demo videos"></ol></div>
+</section>
 
-  <!-- ============ What will you make? ============ -->
-  <section class="section make" id="make" aria-labelledby="make-title">
-    <div class="container">
-      <div class="make-head">
-        <p class="label">Ideas</p>
-        <h2 id="make-title" class="words">What will you make?</h2>
-      </div>
-      <ul class="make-grid">
-        <li class="make-card mc-forest reveal">
-          <div class="mc-art" aria-hidden="true"><span class="yt-pill"><i></i></span></div>
-          <span class="tag">Long videos · Shorts</span>
-          <h3>YouTube</h3>
-          <p>Your channel, your character.</p>
-        </li>
-        <li class="make-card mc-white reveal">
-          <div class="mc-art" aria-hidden="true"><span class="live-pill"><i></i>LIVE</span></div>
-          <span class="tag">Twitch · YouTube · TikTok LIVE</span>
-          <h3>Streams</h3>
-          <p>Chat will have opinions.</p>
-        </li>
-        <li class="make-card mc-lime reveal">
-          <div class="mc-art" aria-hidden="true"><span class="big-punct">?!</span></div>
-          <span class="tag">React · Record · Post</span>
-          <h3>Reactions &amp; videos</h3>
-          <p>Your face, but louder.</p>
-        </li>
-        <li class="make-card mc-lens reveal">
-          <div class="mc-art" aria-hidden="true"><span class="abc"><i>A</i><i>B</i><i>C</i></span></div>
-          <span class="tag">Lessons · Stories</span>
-          <h3>Videos for kids</h3>
-          <p>Lessons with a face kids remember.</p>
-        </li>
-        <li class="make-card mc-ivory reveal">
-          <div class="mc-art" aria-hidden="true"><span class="keys-line"><i></i><i></i><i></i><i></i></span></div><span class="soon">Soon</span>
-          <span class="tag">Face capture for your animation</span>
-          <h3>Your own animation</h3>
-          <p>Act it out, drive your own characters.</p>
-        </li>
-        <li class="make-card mc-avocado reveal">
-          <div class="mc-art" aria-hidden="true"><span class="brand-mark-art">™</span></div>
-          <span class="tag">Ads · Explainers · Mascots</span>
-          <h3>Brand content</h3>
-          <p>Give your brand a face that talks.</p>
-        </li>
-        <li class="make-card mc-sage reveal">
-          <div class="mc-art" aria-hidden="true"><span class="wave duo"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div><span class="soon">Soon</span>
-          <span class="tag">Two hosts · Two characters</span>
-          <h3>Two-person podcast</h3>
-          <p>Talk it out, in character.</p>
-        </li>
-      </ul>
-    </div>
-  </section>
+<section class="voices" id="voices">
+  <canvas id="voiceC" aria-hidden="true"></canvas>
+  <div class="head"><h2>Change the voice too.</h2><p>Record as yourself, publish as anyone.</p></div>
+  <ol id="castL"></ol><ol id="castR"></ol>
+  <p class="spoken" id="line">Pick a voice. It has something to say.</p>
+  <small>AI voices are coming in the next update.</small>
+</section>
 
-  <!-- ============ Videos: demos + tutorials, all from config.videos ============ -->
-  <section class="section videos" id="videos" aria-labelledby="videos-title">
-    <div class="container">
-      <div class="vid-head">
-        <div>
-          <p class="label">Videos</p>
-          <h2 id="videos-title" class="words">Less reading. More watching.</h2>
-        </div>
-        <div class="vid-tabs" role="tablist" aria-label="Video type">
-          <button type="button" role="tab" id="tab-demo" aria-selected="true" aria-controls="vid-list" data-kind="demo">Demos</button>
-          <button type="button" role="tab" id="tab-tutorial" aria-selected="false" aria-controls="vid-list" data-kind="tutorial" tabindex="-1">Tutorials</button>
-        </div>
-      </div>
-      <div class="vid-layout">
-        <div class="vid-player" id="vid-player"></div>
-        <div class="vid-side">
-          <div class="vid-topics" id="vid-topics" role="group" aria-label="Topic" hidden=""></div>
-          <ol class="vid-list" id="vid-list" role="tabpanel" aria-labelledby="tab-demo"></ol>
-          <p class="vid-more" data-youtube-line="" hidden=""><a class="link-arrow" href="#" data-youtube="">Everything on YouTube <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a></p>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="custom" id="custom">
+  <div class="wipe" id="wipe"><canvas id="wipeC" aria-hidden="true"></canvas><input type="range" min="0" max="100" value="46" id="wipeR" aria-label="Slide from sketch to finished character"><span class="grip" aria-hidden="true"></span></div>
+  <div class="copy"><h2>One of one.<br>Yours.</h2><p>Your mascot, your logo, your cat as a wizard. Send a sketch or a sentence and our studio designs, sculpts and rigs it for you.</p>
+  <div class="skins" id="skins" role="group" aria-label="Colour"></div>
+  <a class="btn" href="#order">Order a character</a><small>We reply with questions, a price and a date before anything starts.</small></div>
+</section>
 
-  <!-- ============ Custom character studio ============ -->
-  <section class="section studio" id="custom" aria-labelledby="custom-title">
-    <div class="container grid">
-      <div class="head">
-        <p class="label">Custom characters</p>
-        <h2 id="custom-title" class="words" style="margin-top:24px">A character that's unmistakably you.</h2>
-        <p class="lede">Your mascot, your brand, your cat as a wizard. Designed and rigged by our studio.</p>
-      </div>
-      <div class="contact reveal" id="contact">
-        <a class="btn btn-primary" href="mailto:hello@avatado.com?subject=Custom%20character" data-mail="Custom character">Request a character</a>
-        <p>Or write to <a class="mail" href="mailto:hello@avatado.com" data-mail="">hello@avatado.com</a><span data-discord-line="" hidden=""> · <a href="#" data-discord="">Discord</a></span></p>
-      </div>
-      <ol class="process" aria-label="From concept to finished character">
-        <li class="proc reveal"><div class="proc-art" data-art="sketch" aria-hidden="true"></div><span class="k">01</span><h3>Design</h3></li>
-        <li class="proc reveal"><div class="proc-art" data-art="flat" aria-hidden="true"></div><span class="k">02</span><h3>Expressions</h3></li>
-        <li class="proc reveal"><div class="proc-art" data-art="rig" aria-hidden="true"></div><span class="k">03</span><h3>Rigging</h3></li>
-        <li class="proc reveal"><div class="proc-art" data-art="material" aria-hidden="true"></div><span class="k">04</span><h3>Materials</h3></li>
-        <li class="proc reveal"><div class="proc-art" data-art="final" aria-hidden="true"></div><span class="k">05</span><h3>Yours</h3></li>
-      </ol>
-    </div>
-  </section>
+<section class="order" id="order">
+  <div class="post"><form class="letter" id="orderF" novalidate>
+    <h2>Dear Avatado,</h2><svg class="stamp" viewBox="0 0 96 116" aria-hidden="true"><path d="M4 4h88v108H4z" fill="#F6C848"/><path d="M4 4h88v108H4z" fill="none" stroke="#fff" stroke-width="9" stroke-dasharray="0 10.9" stroke-linecap="round"/><image href="assets/brand/avatado-mark.svg" x="21" y="18" width="54" height="78"/></svg>
+    <label class="idea"><span>I picture</span><textarea name="idea" id="idea" rows="4" maxlength="3000" required></textarea></label>
+    <div class="prints" id="prints"><label class="add"><input type="file" id="pics" accept="image/*" multiple><b>Add pictures</b><span>A sketch, a photo, anything close</span></label></div>
+    <label class="back"><span>Write me back at</span><input type="email" name="email" id="email" autocomplete="email" inputmode="email" placeholder="you@email.com" maxlength="200" required></label>
+    <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="row"><button class="btn" type="submit" id="sendB">Send the letter</button><small>We reply with questions, a price and a date before anything starts.</small></div>
+    <p class="oops" id="oops" role="alert" hidden></p>
+  </form>
+  <div class="sent" id="sent" role="status" tabindex="-1" hidden><h2>Got it.</h2><p id="sentTo"></p><button type="button" class="first" id="again">Write another one</button></div></div>
+  <canvas id="readerC" aria-hidden="true"></canvas>
+</section>
 
-  <!-- ============ Privacy ============ -->
-  <section class="section privacy" id="privacy" aria-labelledby="privacy-title">
-    <div class="container grid">
-      <div class="privacy-art" aria-hidden="true">
-        <span class="ring"></span><span class="ring"></span><span class="ring"></span>
-        <div class="eye-only" id="privacy-eye" style="position:absolute;inset:27%;border-radius:50%;overflow:hidden"><div class="pf-host"></div></div>
-      </div>
-      <div class="privacy-copy">
-        <h2 id="privacy-title" class="words">Your camera stays on your computer.</h2>
-        <ul class="privacy-list">
-          <li><span>01</span>Processed on your PC</li>
-          <li><span>02</span>No camera images uploaded</li>
-          <li><span>03</span>No account, no sign-up</li>
-          <li><span>04</span>Nothing recorded unless you hit Record</li>
-        </ul>
-      </div>
-    </div>
-  </section>
+<section class="get" id="download">
+  <div class="pin"><canvas id="irisC" aria-hidden="true"></canvas>
+  <div class="copy"><h2>Say hi as someone new.</h2><a class="btn" data-dl data-umami-event="Download" href="#download">Download for Windows</a><small>Windows 10 or 11, 64-bit. About 900 MB.</small></div></div>
+</section>
 
-  <!-- ============ Download ============ -->
-  <section class="section download" id="download" aria-labelledby="download-title">
-    <div class="container grid">
-      <div class="dl-copy">
-        <p class="label">Download</p>
-        <h2 id="download-title" class="words" style="margin-top:24px">Ready to be someone else?</h2>
-        <div class="dl-actions">
-          <a class="btn btn-primary btn-large" href="#download" data-download="" data-excite="">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>
-            Download for Windows
-          </a>
-          <a class="link-arrow" href="#requirements">System requirements <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"></path></svg></a>
-        </div>
-        <ul class="dl-meta"><li>Windows 10 &amp; 11, 64-bit</li><li>Free during early access</li><li>About 3 GB</li></ul>
-        <ol class="dl-steps" aria-label="Getting started">
-          <li><span>01</span>Install</li>
-          <li><span>02</span>Pick a character</li>
-          <li><span>03</span>Choose “Avatado Camera” in your app</li>
-        </ol>
-      </div>
-      <div class="dl-stage" id="dl-stage" data-mascot-3d="">
-        <div class="stage-sun" aria-hidden="true"></div>
-        <div class="stage-floor" aria-hidden="true"></div>
-        <div class="pf-host" role="img" aria-label="The Avatado mascot">
-          <img class="pf-poster" src="assets/brand/avatado-mark.svg" alt="" width="530" height="734" loading="lazy">
-        </div>
-        <button class="boop" type="button" data-boop="" aria-label="Boop the mascot"></button>
-        <svg class="badge" viewBox="0 0 200 200" aria-hidden="true">
-          <defs><path id="badge-circle" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"></path></defs>
-          <circle cx="100" cy="100" r="98" fill="#1A3A1F"></circle>
-          <g class="badge-spin"><text font-family="JetBrains Mono, monospace" font-size="13" font-weight="500" fill="#C7D051"><textPath href="#badge-circle" textLength="460" lengthAdjust="spacing">FREE IN EARLY ACCESS · FREE IN EARLY ACCESS · </textPath></text></g>
-          <text x="100" y="114" text-anchor="middle" font-family="Outfit, sans-serif" font-size="44" font-weight="600" fill="#F5C848">free</text>
-        </svg>
-      </div>
-      <p class="smartscreen">
-        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="8.2"></circle><path d="M10 9v5M10 6.2v.1"></path></svg>
-        <span>Windows may say “Windows protected your PC” on first run; the installer isn't code-signed yet. Click <b>More info</b>, then <b>Run anyway</b>.</span>
-      </p>
+<section class="howto" id="howto">
+  <div class="head"><h2>Learn it in ten seconds.</h2><p>One thing per video. Press one and watch.</p></div>
+  <ol class="lessons" id="lessons"></ol>
+</section>
 
-      <div class="req" id="requirements">
-        <div class="req-title"><h3>System requirements</h3><span class="label">Checked by the installer</span></div>
-        <table class="req-table">
-          <thead><tr><th scope="col">Your PC</th><th scope="col">Minimum</th><th scope="col">Recommended</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Windows</th><td colspan="2">Windows 10 or 11, 64-bit</td></tr>
-            <tr><th scope="row">Graphics</th><td data-col="Minimum">GeForce GTX 1060 6 GB or Radeon RX 580, 4 GB video memory</td><td data-col="Recommended">GeForce RTX 3060, Radeon RX 6600 or Arc A750, 8 GB video memory</td></tr>
-            <tr><th scope="row">Processor</th><td data-col="Minimum">4 cores / 8 threads, like Core i7-7700 or Ryzen 5 1600</td><td data-col="Recommended">6 cores / 12 threads, like Core i5-12400 or Ryzen 5 5600</td></tr>
-            <tr><th scope="row">Memory</th><td data-col="Minimum">8 GB</td><td data-col="Recommended">16 GB</td></tr>
-            <tr><th scope="row">Camera</th><td data-col="Minimum">Any webcam</td><td data-col="Recommended">1080p webcam and a lit face</td></tr>
-            <tr><th scope="row">Disk</th><td colspan="2">About 3 GB free</td></tr>
-            <tr><th scope="row">Internet</th><td colspan="2">Only to download and check for updates</td></tr>
-          </tbody>
-        </table>
-        <p class="req-note">The installer scores your PC out of 100 and won't install below the minimum.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ Help ============ -->
-  <section class="section faq" id="help" aria-labelledby="help-title">
-    <div class="container grid">
-      <div class="faq-head">
-        <p class="label">Help</p>
-        <h2 id="help-title" style="margin-top:24px">Stuff people ask.</h2>
-        <p>More in the <a href="guide.html">quick start guide</a>, the <a href="#videos" data-show-tutorials="">tutorials</a>, or at <a href="mailto:hello@avatado.com" data-mail="">hello@avatado.com</a>.</p>
-      </div>
-      <div class="faq-list" id="faq">
-        <div class="faq-item is-open"><h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="fa1" id="fq1">Which apps can I use it with?<span class="pm" aria-hidden="true"></span></button></h3><div class="faq-a" id="fa1" role="region" aria-labelledby="fq1"><div><p>OBS Studio, Streamlabs and other streaming and recording tools. Choose “Avatado Camera” as the camera, or add it in OBS through Spout2 with a transparent background.</p></div></div></div>
-        <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa2" id="fq2">Do I need an iPhone or a special camera?<span class="pm" aria-hidden="true"></span></button></h3><div class="faq-a" id="fa2" role="region" aria-labelledby="fq2"><div><p>No. A normal webcam is enough. Avatado reads your face, body, hands and fingers from that one camera.</p></div></div></div>
-        <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa3" id="fq3">Does my video go online?<span class="pm" aria-hidden="true"></span></button></h3><div class="faq-a" id="fa3" role="region" aria-labelledby="fq3"><div><p>No. Tracking runs on your PC, and the camera image is never uploaded. Recordings are saved only on your computer, and only when you press Record.</p></div></div></div>
-        <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa4" id="fq4">Is it free?<span class="pm" aria-hidden="true"></span></button></h3><div class="faq-a" id="fa4" role="region" aria-labelledby="fq4"><div><p>The app is free during early access. Avatars from the shop and custom characters are paid.</p></div></div></div>
-        <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa5" id="fq5">Can I use my own 3D model?<span class="pm" aria-hidden="true"></span></button></h3><div class="faq-a" id="fa5" role="region" aria-labelledby="fq5"><div><p>Not yet. Avatars are made by the Avatado studio so they track well from the start. If you want your own character, <a href="#custom">request a custom one</a>.</p></div></div></div>
-        <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa6" id="fq6">Windows says it protected my PC. Is that normal?<span class="pm" aria-hidden="true"></span></button></h3><div class="faq-a" id="fa6" role="region" aria-labelledby="fq6"><div><p>Yes. The installer is new and not code-signed yet, and Windows shows this for such apps. Click “More info”, then “Run anyway”. The installer only installs Avatado and the Avatado Camera.</p></div></div></div>
-      </div>
-    </div>
-  </section>
+<section class="help" id="help">
+  <div><h3>Your camera never leaves your PC</h3><p>All the tracking runs on your own computer. Nothing is recorded unless you press Record, and there is no account to make.</p>
+  <h3>Will it run on mine?</h3><table><thead><tr><th></th><th>Minimum</th><th>Smooth</th></tr></thead><tbody><tr><th>Graphics</th><td>GTX 1060 6 GB, RX 580</td><td>RTX 3060, RX 6600, Arc A750</td></tr><tr><th>Processor</th><td>i7-7700, Ryzen 5 1600</td><td>i5-12400, Ryzen 5 5600</td></tr><tr><th>Memory</th><td>8 GB</td><td>16 GB</td></tr><tr><th>Camera</th><td>Any webcam</td><td>1080p, face well lit</td></tr><tr><th>Disk</th><td colspan="2">About 3 GB free</td></tr></tbody></table></div>
+  <div><h3>Good questions</h3>
+  <details><summary>Is it free?</summary><p>The app is free during early access. Shop avatars and custom characters are paid.</p></details>
+  <details><summary>Do I need an iPhone or a special camera?</summary><p>No. A normal webcam is enough.</p></details>
+  <details><summary>Which apps can I use it with?</summary><p>OBS Studio, Streamlabs and other streaming and recording tools. Choose “Avatado Camera” as the camera.</p></details>
+  <details><summary>Can I use my own 3D model?</summary><p>Not yet. Characters are built by our studio so they track well from the first second. You can <a href="#order">order your own</a>.</p></details>
+  <details><summary>Windows says it protected my PC</summary><p>The installer isn’t code-signed yet. Click “More info”, then “Run anyway”.</p></details>
+  <p>More in the <a href="guide.html">quick start</a>, or write to <a href="mailto:hello@avatado.com">hello@avatado.com</a>.</p></div>
+</section>
 </main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="grid foot-top">
-      <div class="foot-lead">
-        <p>Go make something weird.</p>
-        <a class="btn btn-primary" href="#download" data-download="">Download for Windows</a>
-        <ul class="foot-social" aria-label="Avatado on social media"><li data-youtube-line="" hidden=""><a href="#" data-youtube="" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg></a></li><li data-x-line="" hidden=""><a href="#" data-x="" aria-label="X" title="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"></path></svg></a></li><li data-discord-line="" hidden=""><a href="#" data-discord="" aria-label="Discord" title="Discord"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"></path></svg></a></li><li data-instagram-line="" hidden=""><a href="#" data-instagram="" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"></path></svg></a></li><li data-tiktok-line="" hidden=""><a href="#" data-tiktok="" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"></path></svg></a></li></ul>
-      </div>
-      <nav class="foot-col" aria-labelledby="fc1">
-        <h2 id="fc1">Product</h2>
-        <ul><li><a href="#videos">Videos</a></li><li><a href="#custom">Custom characters</a></li><li><a href="#download" data-download="">Download</a></li></ul>
-      </nav>
-      <nav class="foot-col" aria-labelledby="fc2">
-        <h2 id="fc2">Help</h2>
-        <ul><li><a href="#help">Questions</a></li><li><a href="#videos" data-show-tutorials="">Tutorials</a></li><li><a href="guide.html">Quick start</a></li><li><a href="contact.html">Contact</a></li><li><a href="mailto:hello@avatado.com" data-mail="">hello@avatado.com</a></li></ul>
-      </nav>
-      <nav class="foot-col" aria-labelledby="fc3">
-        <h2 id="fc3">Legal</h2>
-        <ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="refund.html">Refunds</a></li></ul>
-      </nav>
-    </div>
-    <div class="foot-word">
-      <img src="assets/brand/avatado-wordmark.svg" alt="Avatado" width="4503" height="810" loading="lazy">
-      <div class="foot-mascot" id="foot-mascot" aria-hidden="true"><div class="pf-host" style="aspect-ratio:530/734"></div></div>
-    </div>
-    <div class="foot-bottom"><span>© 2026 Avatado. All rights reserved.</span><span>Made for people who make stuff.</span></div>
-  </div>
-</footer>
-
-<dialog class="vid-modal" id="vid-modal" aria-label="Video">
-  <div class="vid-modal-box">
-    <div class="vid-modal-player" id="vid-modal-player"></div>
-    <button class="vid-close" type="button" aria-label="Close video"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"></path></svg></button>
-  </div>
-</dialog>
-</body>
-</html>
+<footer><section class="social" id="social"><h2>Keep an eye on us.</h2><ul id="eyes"></ul></section><img src="assets/brand/avatado-wordmark-white.svg" alt="Avatado"><nav aria-label="Footer"><a href="guide.html">Quick start</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><span>© 2026 Avatado</span></nav></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/js/home.js" defer></script></body></html>

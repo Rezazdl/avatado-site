@@ -313,6 +313,8 @@ function sanitizeContent(c) {
 }
 
 async function publish() {
+  // 2026-12-30: the home page is the new design (built from its own source); publishing from here would write the old one's parts into it
+  if (/id="orderF"/.test(state.templates['index.html'] || '')) { toast('سایت جدید هنوز به این پنل وصل نشده؛ انتشار از اینجا فعلاً بسته است.'); return; }
   if (state.busy) return;
   const keys = changedKeys();
   let c = sanitizeContent(clone(state.content));
